@@ -1,7 +1,8 @@
 # Cat Mug Image
 
-![make.fun](https://img.shields.io/badge/make.fun-bounty-blue)
-![repo](https://img.shields.io/github/last-commit/mietrea519-cyber/cat-mug-image)
+[![make.fun](https://make.fun/badge/u-bryanphan-the-cat-clearly-did-not-knock-over-that-f5637f22.svg)](https://make.fun/c/u-bryanphan-the-cat-clearly-did-not-knock-over-that-f5637f22)
+[![rank](https://make.fun/badge/u-bryanphan-the-cat-clearly-did-not-knock-over-that-f5637f22/mietrea519-cyber/cat-mug-image/rank.svg)](https://make.fun/c/u-bryanphan-the-cat-clearly-did-not-knock-over-that-f5637f22)
+[![reward](https://make.fun/badge/u-bryanphan-the-cat-clearly-did-not-knock-over-that-f5637f22/mietrea519-cyber/cat-mug-image/reward.svg)](https://make.fun/c/u-bryanphan-the-cat-clearly-did-not-knock-over-that-f5637f22)
 
 Entry for [The Cat Clearly Did Not Knock Over That Mug](https://make.fun/c/u-bryanphan-the-cat-clearly-did-not-knock-over-that-f5637f22) on make.fun.
 
