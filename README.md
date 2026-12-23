@@ -1,0 +1,1 @@
+# cat-mug-image
